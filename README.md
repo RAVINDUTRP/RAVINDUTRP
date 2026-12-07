@@ -16,7 +16,7 @@
   <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Blue Cyber Divider" />
 </p>
 
-<h3 align="left"> 🧑‍💻 About Me </h3>
+<h3 align="Center"> 🧑‍💻 About Me </h3>
 
 <p align="center" style="margin-top: 0;">
   <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=30&center=true&vCenter=true&width=650&height=80&duration=3000&pause=1000&color=42A5F5&lines=Hi+there+👋;I'm+Ravindu+Thilakarathna!;IT+Undergraduate;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
@@ -32,10 +32,7 @@
 
    - 🚀 Explore my work and projects in my **[Portfolio](https://ravindupiyumal.netlify.app/)**
      
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg" width="100%" alt="Animated Silver Cyber Divider"/>
-</p>
-
+ ---
 
 <h3 align="left">📊 My Statistics</h3>
 
