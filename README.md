@@ -86,7 +86,7 @@
 
 <!-- Databases -->
 <h6>🗄️ Databases</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb,postgres" />
 
 <!-- Programming Languages -->
 <h6>🧠 Programming Languages</h6>
@@ -94,7 +94,7 @@
 
 <!-- Tools & Platforms -->
 <h6>🛠️ Tools & Platforms</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git,vscode,postman,docker,antigravity,cursor,aws" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=git,linux,vscode,postman,docker,antigravity,cursor,aws" />
 
 <!-- Data & Analytics -->
 <h6>📊 Data & Analytics</h6>
