@@ -10,7 +10,9 @@
   <a href="https://ravindupiyumal.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Website-orange?style=flat" /></a>
 </p>
 
- ---
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Blue Cyber Divider" />
+</p>
 
 <h3 align="left"> 🧑‍💻 About Me </h3>
 
@@ -130,10 +132,7 @@
        alt="RAVINDUTRP GitHub Trophies" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Blue Cyber Divider" />
-</p>
-
+---
 > <h3> This is the place where anything you think can become what the world needs.! ✨ </h3>
 ---
 <p align="center">
