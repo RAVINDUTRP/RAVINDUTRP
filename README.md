@@ -1,9 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Blue Cyber Divider" />
-</p>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:42A5F5&height=190&section=header&text=Ravindu%20Piyumal&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BSc%20(Hons)%20Information%20Technology%20%7C%20Sri%20Lanka&descAlignY=60&descSize=14&descColor=E3F2FD" />
-
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RAVINDUTRP&label=Profile%20views&color=0e75b6&style=flat" />
@@ -14,6 +9,8 @@
   &nbsp;
   <a href="https://ravindupiyumal.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Website-orange?style=flat" /></a>
 </p>
+
+ ---
 
 <h3 align="left"> 🧑‍💻 About Me </h3>
 
@@ -133,7 +130,10 @@
        alt="RAVINDUTRP GitHub Trophies" />
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Blue Cyber Divider" />
+</p>
+
 > <h3> This is the place where anything you think can become what the world needs.! ✨ </h3>
 ---
 <p align="center">
