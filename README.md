@@ -1,7 +1,6 @@
-<img align="center" alt="heading" height="25" width="100%" src="https://i.ebayimg.com/images/g/3kIAAOSwsfRgVGuR/s-l1600.jpg">
 
-<h1 align="center">Hi😊, I'm Ravindu Piyumal</h1>
-<h3 align="center">BSc(Hons) Information Technology</h3>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:42A5F5&height=190&section=header&text=Ravindu%20Piyumal&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Information%20Technology%20Undergraduate%20%7C%20Sri%20Lanka&descAlignY=60&descSize=14&descColor=E3F2FD" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RAVINDUTRP&label=Profile%20views&color=0e75b6&style=flat" alt="RAVINDUTRP" /> 
