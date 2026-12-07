@@ -18,7 +18,7 @@
 <h3 align="left"> 🧑‍💻 About Me </h3>
 
 <p align="center" style="margin-top: 0;">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=30&center=true&vCenter=true&width=650&height=80&duration=3000&pause=1000&color=64B5F6&lines=Hi+there+👋;I'm+Ravindu+Piyumal!;IT+Undergraduate;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=20&center=true&vCenter=true&width=650&height=65&duration=3000&pause=1000&color=80D8FF&lines=Hi+there+👋;I'm+Ravindu+Piyumal+Thilakarathna!;IT+Undergraduate+SLIIT;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -161,6 +161,6 @@
 </p>
 
 <!-- END SECTION -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:42A5F5&height=100&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:082653,50:104A85,100:1976B9&height=100&section=footer" alt="footer" />
 
 
