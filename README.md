@@ -1,5 +1,5 @@
 <!-- START SECTION -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:42A5F5&height=190&section=header&text=Ravindu%20Piyumal&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BSc%20(Hons)%20Information%20Technology%20%7C%20Sri%20Lanka&descAlignY=60&descSize=14&descColor=E3F2FD" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:0B1F3A,100:123B68&height=190&section=header&text=Ravindu%20Piyumal&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BSc%20(Hons)%20Information%20Technology%20%7C%20Sri%20Lanka&descAlignY=60&descSize=14&descColor=C5D5E8" />
 
 <!-- STATUS SECTION -->
 <p align="center">
