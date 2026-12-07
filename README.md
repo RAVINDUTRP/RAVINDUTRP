@@ -1,5 +1,7 @@
+<!-- START SECTION -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:42A5F5&height=190&section=header&text=Ravindu%20Piyumal&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BSc%20(Hons)%20Information%20Technology%20%7C%20Sri%20Lanka&descAlignY=60&descSize=14&descColor=E3F2FD" />
 
+<!-- STATUS SECTION -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RAVINDUTRP&label=Profile%20views&color=0e75b6&style=flat" />
   &nbsp;
@@ -14,6 +16,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0969DA,100:0D1117&height=3&section=header" width="100%" alt="Blue divider" />
 </p>
 
+<!-- ABOUT ME SECTION -->
 <h3 align="left"> 🧑‍💻 About Me </h3>
 
 <p align="center" style="margin-top: 0;">
@@ -30,8 +33,11 @@
 
    - 🚀 Explore my work and projects in my **[Portfolio](https://ravindupiyumal.netlify.app/)**
      
- ---
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0969DA,100:0D1117&height=3&section=header" width="100%" alt="Blue divider" />
+</p>
 
+<!-- STATISTICS SECTION -->
 <h3 align="left">📊 My Statistics</h3>
 
 <p align="center">
@@ -58,6 +64,7 @@
 
 ---
 
+<!-- CONTACT SECTION -->
 <h3 align="left">Connect With Me: </h3>
 
 <p align="center">
@@ -93,6 +100,7 @@
 
 ---
 
+<!-- TECH STACK SECTION -->
 <h3 align="left"> 🛠️ Tech Stack & Tools </h3>
 
 <!-- Frontend -->
@@ -124,6 +132,8 @@
 <img src="https://go-skill-icons.vercel.app/api/icons?i=figma" />
 
 ---
+
+<!-- TROPHY SECTION -->
 <h3>🏆 GitHub Trophy Cabinet</h3>
 
 <p align="center">
@@ -132,16 +142,25 @@
        alt="RAVINDUTRP GitHub Trophies" />
 </p>
 
----
+<!-- THOUGHT SECTION -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:8B949E,100:0D1117&height=3&section=header" width="100%" alt="Gray Divider"/>
+</p>
+
 > <h3> This is the place where anything you think can become what the world needs.! ✨ </h3>
----
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:8B949E,100:0D1117&height=3&section=header" width="100%" alt="Gray Divider"/>
+</p>
+
+<!-- BUY ME COFFEE SECTION -->
 <p align="center">
   <a href="https://buymeacoffee.com/ravindupiyumal">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150" />
   </a>
 </p>
 
-
+<!-- END SECTION -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:42A5F5&height=100&section=footer" alt="footer" />
 
 
