@@ -8,7 +8,7 @@
 
 ---
 
-<h4 align="left"> 🧑‍💻 ABOUT ME: </h4>
+<h3 align="left"> 🧑‍💻 About Me </h3>
 
 <p align="center" style="margin-top: 0;">
   <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=30&center=true&vCenter=true&width=650&height=80&duration=3000&pause=1000&color=42A5F5&lines=Hi+there+👋;I'm+Ravindu+Thilakarathna!;IT+Undergraduate;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
@@ -27,7 +27,7 @@
      
 ---
 
-<h4 align="center"> 📊 MY STATISTICS : </h4>
+<h3 align="left"> 📊 My Statistics </h3>
 <p align="center">
 <table align="center">
 <tr border="none"> 
@@ -47,7 +47,7 @@
 
 ---
 
-<h4 align="center">CONNECT WITH ME : </h4>
+<h3 align="left">Connect With Me: </h3>
 
 <p align="center">
   <!-- LinkedIn -->
@@ -74,7 +74,7 @@
 
 ---
 
-<h4 align="center"> 🛠️ TECH STACK & TOOLS: </h4>
+<h3 align="left"> 🛠️ Tech Stack & Tools </h3>
 
 <!-- Frontend -->
 <h6>🎨 Frontend</h6>
@@ -105,7 +105,7 @@
 <img src="https://go-skill-icons.vercel.app/api/icons?i=figma" />
 
 ---
-<h4>🏆 GitHub Trophy Cabinet</h4>
+<h3>🏆 GitHub Trophy Cabinet</h3>
 
 <p align="center">
   <img width="80%" 
