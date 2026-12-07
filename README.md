@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Blue Cyber Divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0969DA,100:0D1117&height=3&section=header" width="100%" alt="Blue divider" />
 </p>
 
 <h3 align="left"> 🧑‍💻 About Me </h3>
