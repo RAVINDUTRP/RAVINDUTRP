@@ -75,6 +75,14 @@
   <a href="https://www.instagram.com/_ravindu_piyumal_/" target="_blank" style="margin: 0 10px;">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
+  <!-- X (Twitter) -->
+  <a href="https://x.com/ravindupt?s=11" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
+  </a>
+  <!-- WhatsApp -->
+  <a href="https://wa.me/94740120374" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
   <!-- YouTube -->
   <a href="https://www.youtube.com/@ravindupiyumal_rv" target="_blank" style="margin: 0 10px;">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
