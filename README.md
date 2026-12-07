@@ -12,9 +12,7 @@
   <a href="https://ravindupiyumal.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Website-orange?style=flat" /></a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0969DA,100:0D1117&height=3&section=header" width="100%" alt="Blue divider" />
-</p>
+---
 
 <!-- ABOUT ME SECTION -->
 <h3 align="left"> 🧑‍💻 About Me </h3>
@@ -32,10 +30,8 @@
    - 📫 How to reach me **ravindupiyumal483@gmail.com**
 
    - 🚀 Explore my work and projects in my **[Portfolio](https://ravindupiyumal.netlify.app/)**
-     
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0969DA,100:0D1117&height=3&section=header" width="100%" alt="Blue divider" />
-</p>
+
+---
 
 <!-- STATISTICS SECTION -->
 <h3 align="center">📊 MY STATISTICS </h3>
