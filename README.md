@@ -74,38 +74,38 @@
 
 ---
 
-<h4 align="center">TECH STACK & TOOLS: </h4>
+<h4 align="center"> 🛠️ TECH STACK & TOOLS: </h4>
 
 <!-- Frontend -->
-<h3>🎨 Frontend</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,tailwind,bootstrap,js,react" />
+<h6>🎨 Frontend</h6>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,tailwind,bootstrap,js,react,ts" />
 
 <!-- Backend -->
-<h3>⚙️ Backend</h3>
+<h6>⚙️ Backend</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,spring" />
 
 <!-- Databases -->
-<h3>🗄️ Databases</h3>
+<h6>🗄️ Databases</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb" />
 
 <!-- Programming Languages -->
-<h3>🧠 Programming Languages</h3>
+<h6>🧠 Programming Languages</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,python" />
 
 <!-- Tools & Platforms -->
-<h3>🛠️ Tools & Platforms</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git,linux,vscode,postman,docker" />
+<h6>🛠️ Tools & Platforms</h6>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=git,linux,vscode,postman,docker,aws" />
 
 <!-- Data & Analytics -->
-<h3>📊 Data & Analytics</h3>
+<h6>📊 Data & Analytics</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter,pbi" />
 
 <!-- Design -->
-<h3>🎨 Design</h3>
+<h6>🎨 Design</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=figma" />
 
 ---
-<h3>🏆 GitHub Trophy Cabinet</h3>
+<h4>🏆 GitHub Trophy Cabinet</h4>
 
 <p align="center">
   <img width="80%" 
