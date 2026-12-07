@@ -38,7 +38,7 @@
 </p>
 
 <!-- STATISTICS SECTION -->
-<h3 align="left">📊 My Statistics</h3>
+<h3 align="center">📊 MY STATISTICS </h3>
 
 <p align="center">
 <table align="center" border="0" cellpadding="0" cellspacing="0">
@@ -101,7 +101,7 @@
 ---
 
 <!-- TECH STACK SECTION -->
-<h3 align="left"> 🛠️ Tech Stack & Tools </h3>
+<h3 align="center"> 🛠️ TECH STACK 7 TOOLS</h3>
 
 <!-- Frontend -->
 <h6>🎨 Frontend</h6>
