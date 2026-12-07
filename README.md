@@ -60,9 +60,7 @@
 </table>
 </p>
 
-<p align="center">
-  <img src="divider_data_capsul.svg" alt="Blue Divider" />
-</p>
+---
 
 <!-- CONTACT SECTION -->
 <h3 align="left">Connect With Me: </h3>
@@ -133,9 +131,7 @@
 <h6>🎨 Design</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=figma" />
 
-<p align="center">
-  <img src="divider_data_capsul.svg" alt="Blue Divider" />
-</p>
+---
 
 <!-- TROPHY SECTION -->
 <h3>🏆 GitHub Trophy Cabinet</h3>
