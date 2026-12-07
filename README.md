@@ -1,4 +1,9 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:42A5F5&height=190&section=header&text=Ravindu%20Piyumal&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BSc%20(Hons)%20Information%20Technology%20%7C%20Sri%20Lanka&descAlignY=60&descSize=14&descColor=E3F2FD" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:42A5F5&height=190&section=header&text=Ravindu%20Thilakarathna&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BSc%20(Hons)%20Information%20Technology%20%7C%20Sri%20Lanka&descAlignY=60&descSize=14&descColor=E3F2FD" />
+
+<p align="center" style="margin-top: 0;">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=30&center=true&vCenter=true&width=650&height=80&duration=3000&pause=1000&color=42A5F5&lines=Hi+there+👋;I'm+Ravindu+Piyumal!;IT+Undergraduate;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RAVINDUTRP&label=Profile%20views&color=0e75b6&style=flat" alt="RAVINDUTRP" /> 
