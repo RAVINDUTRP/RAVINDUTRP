@@ -18,7 +18,7 @@
 <h3 align="left"> 🧑‍💻 About Me </h3>
 
 <p align="center" style="margin-top: 0;">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=30&center=true&vCenter=true&width=650&height=80&duration=3000&pause=1000&color=123B68&lines=Hi+there+👋;I'm+Ravindu+Thilakarathna!;IT+Undergraduate;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=30&center=true&vCenter=true&width=650&height=80&duration=3000&pause=1000&color=64B5F6&lines=Hi+there+👋;I'm+Ravindu+Piyumal!;IT+Undergraduate;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
 </p>
 
 <p align="center">
