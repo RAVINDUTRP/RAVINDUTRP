@@ -96,10 +96,12 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="divider_data_capsul.svg" alt="Blue Divider" />
+</p>
 
 <!-- TECH STACK SECTION -->
-<h3 align="center"> 🛠️ TECH STACK 7 TOOLS</h3>
+<h3 align="center"> 🛠️ TECH STACK & TOOLS</h3>
 
 <!-- Frontend -->
 <h6>🎨 Frontend</h6>
