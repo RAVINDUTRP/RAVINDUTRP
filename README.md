@@ -12,7 +12,9 @@
   <a href="https://ravindupiyumal.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Website-orange?style=flat" /></a>
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Blue Cyber Divider" />
+</p>
 
 <h3 align="left"> 🧑‍💻 About Me </h3>
 
@@ -29,9 +31,10 @@
    - 📫 How to reach me **ravindupiyumal483@gmail.com**
 
    - 🚀 Explore my work and projects in my **[Portfolio](https://ravindupiyumal.netlify.app/)**
-
      
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg" width="100%" alt="Animated Silver Cyber Divider"/>
+</p>
 
 
 <h3 align="left">📊 My Statistics</h3>
