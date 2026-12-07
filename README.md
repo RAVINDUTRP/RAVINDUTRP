@@ -31,7 +31,9 @@
 
    - 🚀 Explore my work and projects in my **[Portfolio](https://ravindupiyumal.netlify.app/)**
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg" alt="Blue Divider" />
+</p>
 
 <!-- STATISTICS SECTION -->
 <h3 align="center">📊 MY STATISTICS </h3>
