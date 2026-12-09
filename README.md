@@ -12,21 +12,19 @@
   <a href="https://ravindupiyumal.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Website-orange?style=flat" /></a>
 </p>
 
-<p align="center" style="margin-top: 0;">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=20&center=true&vCenter=true&width=650&height=65&duration=3000&pause=1000&color=80D8FF&lines=Hi+there+👋;I'm+Ravindu+Piyumal+Thilakarathna!;IT+Undergraduate+SLIIT;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
-</p>
-
 ---
 
 <!-- ABOUT ME SECTION -->
 <h3 align="left"> 🧑‍💻 About Me </h3>
 
+<p align="center" style="margin-top: 0;">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=20&center=true&vCenter=true&width=650&height=65&duration=3000&pause=1000&color=80D8FF&lines=Hi+there+👋;I'm+Ravindu+Piyumal+Thilakarathna!;IT+Undergraduate+SLIIT;Aspiring+Software+Engineer;Frontend+Development;UI%2FUX+Design" alt="Typing SVG" />
+</p>
 
-
-<p align="center">
+<!-- <p align="center">
   <img alt="Coding" width="450" src="https://i.pinimg.com/originals/bc/98/c9/bc98c9dcc76893a46fc71f3920846a05.gif" />
 </p>
-  
+   -->
    - 👨‍🎓 I’m an Undergraduate at **SLIIT**
       
    - 📫 How to reach me **ravindupiyumal483@gmail.com**
