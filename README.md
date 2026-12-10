@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-<img width="650" height="350" alt="Neon Developer Workstation Cutout" src="https://github.com/user-attachments/assets/b8b9f953-c758-4f53-87b4-7954843d31d7" />
+<img width="650" height="370" alt="Neon Developer Workstation Cutout" src="https://github.com/user-attachments/assets/b8b9f953-c758-4f53-87b4-7954843d31d7" />
 </p>
   
    - 👨‍🎓 I’m an Undergraduate at **SLIIT**
