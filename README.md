@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/38b8e1e3-40c6-49c9-8a1d-f58d6bc0ca2d" />
+<img width="650" height="350" alt="github_developer_banner_transparent" src="https://github.com/user-attachments/assets/66b0ad50-de4d-4ecb-8fd4-9d5fcd0b9e94" />
 </p>
   
    - 👨‍🎓 I’m an Undergraduate at **SLIIT**
