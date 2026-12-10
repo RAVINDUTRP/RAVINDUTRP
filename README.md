@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img alt="Coding" width="450" src="https://i.pinimg.com/originals/bc/98/c9/bc98c9dcc76893a46fc71f3920846a05.gif" />
+ <img width="1536" height="1024" alt="Space Gray Laptop with VS Code Screen" src="https://github.com/user-attachments/assets/fdf34244-59c5-4f37-ba1b-d01ed60a7c4a" />
 </p>
   
    - 👨‍🎓 I’m an Undergraduate at **SLIIT**
