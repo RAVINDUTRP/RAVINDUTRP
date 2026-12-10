@@ -14,6 +14,9 @@
 
 ---
 
+<img width="1672" height="941" alt="Neon Developer Coding Workspace (2)" src="https://github.com/user-attachments/assets/dd1ee35e-143d-445f-9581-dd012b62e454" />
+
+
 <!-- ABOUT ME SECTION -->
 <h3 align="left"> 🧑‍💻 About Me </h3>
 
