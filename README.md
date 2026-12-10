@@ -22,7 +22,8 @@
 </p>
 
 <p align="center">
-<p align="center"><img src="https://github.com/user-attachments/assets/92ee946d-19c1-44d4-9f06-be57498ddc2e" alt="Black MacBook Coding" width="500" /></p></p>
+  <img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/38b8e1e3-40c6-49c9-8a1d-f58d6bc0ca2d" />
+</p>
   
    - 👨‍🎓 I’m an Undergraduate at **SLIIT**
       
