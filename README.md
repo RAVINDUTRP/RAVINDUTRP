@@ -117,17 +117,13 @@
 <img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark" />
 
 <h6>🛠️ Tools & Platforms</h6>
-<img src="https://skillicons.dev/icons?i=git,linux,vscode,postman,docker,aws&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,linux,vscode,antigravity,postman,docker,cursor,aws&theme=dark" />
 
 <h6>📊 Data & Analytics</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter,pbi" />
 
 <h6>🎨 Design</h6>
 <img src="https://skillicons.dev/icons?i=figma&theme=dark" />
-
-<h6>🚀 Additional Tools</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=antigravity,cursor" />
-
 
 ---
 
