@@ -101,35 +101,33 @@
 </p>
 
 <!-- TECH STACK SECTION -->
-<h3 align="center"> 🛠️ TECH STACK & TOOLS</h3>
 
-<!-- Frontend -->
+<h3 align="center">🛠️ TECH STACK & TOOLS</h3>
+
 <h6>🎨 Frontend</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,tailwind,bootstrap,js,react,ts" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,ts&theme=dark" />
 
-<!-- Backend -->
 <h6>⚙️ Backend</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,spring" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring&theme=dark" />
 
-<!-- Databases -->
 <h6>🗄️ Databases</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb,postgres" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark" />
 
-<!-- Programming Languages -->
 <h6>🧠 Programming Languages</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,python" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark" />
 
-<!-- Tools & Platforms -->
 <h6>🛠️ Tools & Platforms</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git,linux,vscode,postman,docker,antigravity,cursor,aws" />
+<img src="https://skillicons.dev/icons?i=git,linux,vscode,postman,docker,aws&theme=dark" />
 
-<!-- Data & Analytics -->
 <h6>📊 Data & Analytics</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter,pbi" />
 
-<!-- Design -->
 <h6>🎨 Design</h6>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=figma" />
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" />
+
+<h6>🚀 Additional Tools</h6>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=antigravity,cursor" />
+
 
 ---
 
