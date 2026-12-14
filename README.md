@@ -107,7 +107,7 @@
 
 <!-- Frontend -->
 <h4>🎨 Frontend</h6>
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,ts,nextjs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,ts&theme=dark" />
 
 <!-- Backend -->
 <h6>⚙️ Backend</h6>
