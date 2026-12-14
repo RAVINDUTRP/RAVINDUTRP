@@ -103,7 +103,7 @@
 <!-- TECH STACK SECTION -->
 
 
-<h2 align="center">🛠️ TECH STACK & TOOLS</h2>
+<h3 align="center">🛠️ TECH STACK & TOOLS</h3>
 
 <!-- Frontend -->
 <h4>🎨 Frontend</h6>
@@ -128,6 +128,7 @@
 <!-- Data & Analytics -->
 <h6>📊 Data & Analytics</h6>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter,powerbi" />
+
 <!-- Design -->
 <h6>🎨 Design</h6>
 <img src="https://skillicons.dev/icons?i=figma&theme=dark" />
