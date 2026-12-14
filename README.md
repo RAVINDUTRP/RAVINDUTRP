@@ -102,21 +102,36 @@
 
 <!-- TECH STACK SECTION -->
 
-<h3 align="center">🛠️ TECH STACK & TOOLS</h3>
 
-<h6>🎨 Frontend</h6> <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,tailwind,bootstrap,js,react,ts" />
+<h2 align="center">🛠️ TECH STACK & TOOLS</h2>
 
-<h6>⚙️ Backend</h6> <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,spring" />
+<!-- Frontend -->
+<h4>🎨 Frontend</h6>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react,ts,nextjs&theme=dark" />
 
-<h6>🗄️ Databases</h6> <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,mongodb,postgres" />
+<!-- Backend -->
+<h6>⚙️ Backend</h6>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring&theme=dark" />
 
-<h6>🧠 Programming Languages</h6> <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,python" />
+<!-- Databases -->
+<h6>🗄️ Databases</h6>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark" />
 
-<h6>🛠️ Tools & Platforms</h6> <img src="https://skillicons.dev/icons?i=git,githubactions,vscode,postman,docker,aws&theme=dark" />
+<!-- Programming Languages -->
+<h6>🧠 Programming Languages</h6>
+<img src="https://skillicons.dev/icons?i=c,cpp,py&theme=dark" />
 
-<h6>📊 Data & Analytics</h6> <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter,pbi" />
+<!-- Tools & Platforms -->
+<h6>🛠️ Tools & Platforms</h6>
+<img src="https://skillicons.dev/icons?i=git,githubactions,vscode,postman,docker,aws&theme=dark" />
 
-<h6>🎨 Design</h6> <img src="https://go-skill-icons.vercel.app/api/icons?i=figma" />
+<!-- Data & Analytics -->
+<h6>📊 Data & Analytics</h6>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter,powerbi" />
+<!-- Design -->
+<h6>🎨 Design</h6>
+<img src="https://skillicons.dev/icons?i=figma&theme=dark" />
+
 
 ---
 
