@@ -38,27 +38,19 @@
 <!-- STATISTICS SECTION -->
 <h3 align="center">📊 MY STATISTICS </h3>
 
+<br>
+
 <p align="center">
-<table align="center" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td width="50%" align="center">
-
-<img src="https://github-readme-stats-mu-dusky.vercel.app/api?username=RAVINDUTRP&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=c9d1d9&icon_color=58a6ff" />
-
-<br><br>
-
-<img title="GitHub Streak" alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=RAVINDUTRP&theme=dark&hide_border=true" />
-
-</td>
-
-<td width="50%" align="center">
-
-<img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=RAVINDUTRP&theme=dark&hide_border=true&no-bg=true&no-frame=false&langs_count=10"/>
-
-</td>
-</tr>
-</table>
+  <img height="170" src="https://github-readme-stats-mu-dusky.vercel.app/api?username=RAVINDUTRP&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=RAVINDUTRP&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=c9d1d9&text_color=c9d1d9" alt="Top Languages" />
 </p>
+
+<br>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=RAVINDUTRP&theme=dark&hide_border=true" alt="GitHub Streak" />
+</p>
+
 
 ---
 
