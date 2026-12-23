@@ -118,7 +118,7 @@
 
 <!-- Data & Analytics -->
 <h6>Data & Analytics</h6>
-<img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/bar-chart-line-fill.svg" width="40" alt="Power BI"/>
+
 
 <!-- Design -->
 <h6>Design</h6>
