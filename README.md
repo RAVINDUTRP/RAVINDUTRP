@@ -118,7 +118,7 @@
 
 <!-- Data & Analytics -->
 <h6>Data & Analytics</h6>
-
+<img src="https://skills.syvixor.com/api/icons?i=jupyter,powerbi" />
 
 <!-- Design -->
 <h6>Design</h6>
