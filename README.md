@@ -88,9 +88,7 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="divider_data_capsul.svg" alt="Blue Divider" />
-</p>
+---
 
 <!-- TECH STACK SECTION -->
 
